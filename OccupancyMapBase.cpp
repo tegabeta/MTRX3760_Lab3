@@ -82,7 +82,6 @@ void COccupancyMapBase::EvalPerformance( std::string ObservationsFName, std::str
   std::cout << "Total time to test all points: " << MeanRuntime << " ms" << std::endl;      
 };
 
-
 //--Helper function to validate and time----------------------------------------------------------
 double COccupancyMapBase::FindTotRuntime()
 {
