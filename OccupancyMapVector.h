@@ -31,9 +31,20 @@ class COccupancyMapVector: public COccupancyMapBase
 
   private:
     //--Data------------------------------------------------------------------------------------------------
-    std::string _OccupancyMapName;
+    std::vector<std::vector<bool>> myMap; // 2D vector to store the occupancy map
+
     
     //--Helper Functions------------------------------------------------------------------------------------
+    void ResizeMap(int x, int y) 
+    {
+      // Resize the map to accommodate the location (x, y)
+      myMap.resize(std::max(myMap.size(), x + 1), std::vector<bool>());
+
+      for (int i = 0; i <= x; ++i) 
+      {
+          myMap[i].resize(std::max(myMap[i].size(), y + 1), false);
+      }
+    }
 };
 
 

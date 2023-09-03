@@ -1,8 +1,9 @@
 
 // a start on a test file for developing your occupancy maps
 
-
-#include "OccupancyMapHash.h"
+//#include "OccupancyMapHash.h"
+#include "OccupancyMapSet.h"
+#include "OccupancyMapVector.h"
 #include <iostream>
 
 //-----------------------------------------------------------------------------
@@ -29,6 +30,7 @@ int main()
     COccupancyMapHash myMap;
     myMap.EvalPerformance( "ExampleObservations_Small.txt", "ExampleNotObserved_Small.txt" );
   }
+
 
   return 0;
 }
