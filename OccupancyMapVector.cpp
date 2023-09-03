@@ -17,7 +17,8 @@
 // Vector class for an occupancy map
 std::string COccupancyMapVector::GetNameOfApproach()
 {
-
+    _OccupancyMapName = quote(COccupancyMapVector);
+    return _OccupancyMapName;
 };
 
 void COccupancyMapVector::AddOccupiedLocation(std::pair<int,int> Location)

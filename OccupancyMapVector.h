@@ -31,7 +31,8 @@ class COccupancyMapVector: public COccupancyMapBase
 
   private:
     //--Data------------------------------------------------------------------------------------------------
-   
+    std::string _OccupancyMapName;
+    
     //--Helper Functions------------------------------------------------------------------------------------
 };
 

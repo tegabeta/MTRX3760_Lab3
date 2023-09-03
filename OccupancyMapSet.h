@@ -10,6 +10,7 @@
 #include <string>
 #include <utility>        // std::pair
 #include <vector>
+#include <set>
 
 //----------------------------------------------------------------------------------------------------------
 // Vector class for an occupancy map.
@@ -31,7 +32,7 @@ class COccupancyMapSet: public COccupancyMapBase
 
   private:
     //--Data------------------------------------------------------------------------------------------------
-   
+	  std::set<std::pair<int, int>> occupiedLocations; // Data structure to store occupied locations   
     //--Helper Functions------------------------------------------------------------------------------------
 };
 
