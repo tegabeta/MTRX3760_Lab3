@@ -38,11 +38,12 @@ class COccupancyMapVector: public COccupancyMapBase
     void ResizeMap(int x, int y) 
     {
       // Resize the map to accommodate the location (x, y)
-      myMap.resize(std::max(myMap.size(), x + 1), std::vector<bool>());
+      myMap.resize(static_cast<std::size_t>(std::max(static_cast<int>(myMap.size()), x + 1)), std::vector<bool>());
 
       for (int i = 0; i <= x; ++i) 
       {
-          myMap[i].resize(std::max(myMap[i].size(), y + 1), false);
+        myMap[i].resize(static_cast<std::size_t>(std::max(static_cast<int>(myMap[i].size()), y + 1)), false);
+
       }
     }
 };

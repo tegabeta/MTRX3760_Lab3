@@ -9,7 +9,7 @@
 //-----------------------------------------------------------------------------
 int main()
 {
-
+  /*
   // Test basic functionality, development purposes only; remove before shipping
   {
     COccupancyMapHash myOccupancyMap;
@@ -29,8 +29,17 @@ int main()
     // More comprehensive test
     COccupancyMapHash myMap;
     myMap.EvalPerformance( "ExampleObservations_Small.txt", "ExampleNotObserved_Small.txt" );
-  }
+  } */
 
+  // Create instances of both approaches
+  COccupancyMapSet setApproach;
+  COccupancyMapVector vectorApproach;
+
+  // Evaluate the Set-Based Approach
+  setApproach.EvalPerformance("ExampleObservations_Small.txt", "ExampleNotObserved_Small.txt");
+
+  // Evaluate the Vector-Based Approach
+  vectorApproach.EvalPerformance("ExampleObservations_Small.txt", "ExampleNotObserved_Small.txt");
 
   return 0;
 }
